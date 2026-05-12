@@ -114,6 +114,10 @@
       <p>Each step produces focused, high-quality output. The chain takes 4 minutes instead of the 1 minute a single prompt would take &mdash; but the result is dramatically better.</p>
 
       <div class="tip-box">
+        <strong>File-backed chaining:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> turns this pattern into durable phase plans for large agent tasks. Its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> split work into self-contained phase files with a manifest, handoffs, acceptance criteria, and status, so the chain survives context resets instead of living only in chat.
+      </div>
+
+      <div class="tip-box">
         <strong>When to chain vs single prompt:</strong> If your task has more than 2-3 distinct sub-goals, chain it. If the output of one task feeds another, chain it. If quality matters more than speed, chain it. For quick one-off questions, a single prompt is fine.
       </div>
     </section>

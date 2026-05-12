@@ -400,6 +400,10 @@ def test_refund_policy_question():
       <p><strong>When to use which:</strong> Use <strong>RAGAS</strong> for exploratory evaluation &mdash; "how good is my system right now?" Use <strong>DeepEval</strong> for automated testing &mdash; "did this change make things worse?" Use both in a mature RAG project: RAGAS for experimentation, DeepEval for CI/CD quality gates.</p>
     </div>
 
+    <div class="pipeline-box">
+      <p><strong>Different deterministic gates:</strong> RAG evals test retrieval and generation behavior; <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/traceability-validation.md" target="_blank">validation model</a> tests artifact structure, references, and traceability. In a docs-backed RAG product, you may want both: one gate for answer quality and one gate for the delivery evidence around the system.</p>
+    </div>
+
     <!-- ============================================ -->
     <h2>Debugging Retrieval Failures</h2>
 

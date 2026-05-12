@@ -269,6 +269,10 @@
       The most reliable persistence strategy for coding agents? <strong>The filesystem itself.</strong> Git commits, progress files, configuration files &mdash; these survive anything. If the process crashes, the context window is lost, but the files on disk remain. This is why Anthropic's guide for long-running agents emphasizes writing progress to files, not relying on in-memory state.
     </p>
 
+    <div class="tip-box">
+      <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> is a concrete example of persistence as harness design: its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/README.md" target="_blank">repo-attached setup</a> keeps workflow configuration, generated host files, optional kits, and validator-visible artifacts on disk. The model can forget; the repository still carries the delivery surface the next session can inspect.
+    </div>
+
     <!-- How They Work Together -->
     <h2>How the Components Work Together</h2>
 

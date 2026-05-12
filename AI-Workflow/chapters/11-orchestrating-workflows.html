@@ -126,6 +126,10 @@ End with the PR URL.</code></pre>
       <p><strong>Review the output.</strong> A pipeline that generates code, tests, and a PR in one shot is powerful &mdash; and dangerous if you don&rsquo;t review it. Always check the generated code before approving the PR. The pipeline handles the mechanical work; you provide the judgment.</p>
     </div>
 
+    <div class="automation-box">
+      <p><strong>Durable state matters once a pipeline spans more than one sitting.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plan model</a> keeps phase files and <code>plan.toml</code> status outside the chat, so a workflow can stop, report, resume, or fail with evidence. Use the same idea when your Claude Code pipeline needs more than a linear prompt and a hopeful memory.</p>
+    </div>
+
     <h2>Composing Skills into Workflows</h2>
 
     <p>The feature pipeline works because it calls multiple automations in sequence. You can build the same pattern for any multi-step process:</p>

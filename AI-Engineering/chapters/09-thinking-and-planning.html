@@ -146,6 +146,10 @@ For routine work — adaptive thinking on Opus 4.6 / 4.7 handles it:
 
     <p>Plan Mode in Claude Code today: invoke it with <code>/plan &lt;task&gt;</code> (the inline argument lets you skip the chat round-trip), or set <code>permissions.defaultMode: "plan"</code> in <code>settings.json</code> so every session in a high-risk module starts there. Once a plan exists, <code>Ctrl+G</code> opens it in your editor for direct edits, and Claude uses the <code>AskUserQuestion</code> tool to clarify gaps before proposing the next step.</p>
 
+    <div class="team-tip">
+      <strong>Durable plan state:</strong> For repo-scale work, <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> use a <code>plan.toml</code> manifest plus phase files to keep status, dependencies, and acceptance criteria on disk. That is the same plan-execute-validate idea, but with a file-backed handoff surface that survives context resets and lets the next agent audit what is already done before continuing.
+    </div>
+
     <h2>The Plan-Execute-Validate Pattern</h2>
 
     <p>The most effective way to use plan mode is a structured three-phase approach. This isn't just a suggestion — you can encode it directly into skills.</p>

@@ -153,6 +153,10 @@ do_stuff</div>
 
     <p>Exception: when the tool returns content meant to be read (like a web page or document), natural language is fine. The rule is: <strong>data should be structured, content can be natural.</strong></p>
 
+    <div class="tip-box">
+      <strong>Design CLIs like agent tools.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/specs/CLISPEC.md" target="_blank">CLISPEC format</a> documents commands with arguments, options, exit codes, and examples so an agent can reason about the interface predictably. That is the same discipline you want in any tool schema: clear inputs, clear outputs, and no hidden behavior.
+    </div>
+
     <h2>Writing Descriptions That LLMs Understand</h2>
 
     <p>This is where most tool designers get it wrong. They write descriptions for humans and forget that an LLM reads them differently. Here&rsquo;s what LLMs need:</p>

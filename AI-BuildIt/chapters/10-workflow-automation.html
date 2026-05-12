@@ -319,6 +319,10 @@ async def handle_github_event(request: Request):
 
     <p>The orchestrator is a central function that coordinates the workflow. It tracks which steps have completed, handles failures, and decides whether to continue or abort.</p>
 
+    <div class="tip-box">
+      <strong>Stateful workflow reference:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> use a manifest plus phase files to track status, dependencies, and failure details. That pattern is worth copying when an automation must stop, report clearly, and resume later without losing state.
+    </div>
+
     <pre><code>async def orchestrate_email_pipeline(email):
     """Central orchestrator for email processing."""
     try:

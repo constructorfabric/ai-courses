@@ -96,6 +96,10 @@
       </table>
 
       <p>The critical insight: <strong>the human dominates the first and last phases</strong>. You define what to build and you verify it was built correctly. AI dominates the middle. This is the 80/20 rule from Chapter 3 in practice.</p>
+
+      <div class="tip-box">
+        <strong>Applied pipeline example:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> models this as a file-backed delivery system where kits can provide artifact templates, rules, checklists, examples, workflows, and validation material. Its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/specs/kit/kit.md" target="_blank">kit specification</a> is useful when a team wants the SDD cycle to become reusable project infrastructure instead of a one-off document convention.
+      </div>
     </section>
 
     <!-- The Specification Document -->
@@ -280,6 +284,10 @@ Dependencies: Steps 1-4</code></pre>
   the spec in docs/specs/offline-favorites.md. For each acceptance
   criterion, confirm whether it's implemented and tested. Flag any
   gaps or non-goals that were accidentally included."</code></pre>
+
+      <div class="tip-box">
+        <strong>Separate AI review from deterministic checks.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/traceability-validation.md" target="_blank">validation feature</a> checks configured structure, cross-references, traceability markers, and queryable IDs with repeatable reports. That does not prove the product is correct, but it catches broken spec links and missing evidence before human review starts.
+      </div>
 
       <p><span class="profession-tag">DevOps</span> For infrastructure specs, validation means running <code>terraform plan</code>, <code>kubectl --dry-run</code>, or integration tests against a staging environment. The spec should define what "done" looks like for infrastructure just as precisely as for application code: "RDS instance is Multi-AZ, encrypted, and accessible only from the ECS security group."</p>
     </section>

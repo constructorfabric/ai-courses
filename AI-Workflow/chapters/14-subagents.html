@@ -194,6 +194,10 @@ End with a one-line PR verdict: ship / fix-then-ship / rework.</code></pre>
 
     <p>The decision rule is mostly about output volume: <strong>does the task generate a bunch of stuff you don&rsquo;t want to see in the main thread?</strong> If yes, subagent. If no, skill.</p>
 
+    <div class="automation-box">
+      <p><strong>Some teams generate their specialist wiring.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/agent-integration.md" target="_blank">agent integration feature</a> turns shared workflow definitions into agent-native entry points, including named specialist roles. For Claude Code-heavy teams, that pattern keeps the subagent files aligned with the workflow rules instead of letting every project drift by hand.</p>
+    </div>
+
     <h2>Cost Optimization: Right-Sizing the Model</h2>
 
     <p>Every subagent invocation is its own model call. The model field gives you a knob most people forget about.</p>

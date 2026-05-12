@@ -123,6 +123,10 @@ End sprint loop
 - 2 consecutive failures → escalate to human with full context
 - CRITICAL security finding → immediate human escalation</code></pre>
       </div>
+
+      <div class="tip-box">
+        <strong>Pipeline state on disk:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plan model</a> keeps the same full-pipeline discipline in files: a manifest tracks phases, dependencies, failures, and next actions. That is useful when a factory run spans multiple sessions and you need the next agent to resume without guessing.
+      </div>
     </section>
 
     <!-- ===== The Full Execution Log ===== -->

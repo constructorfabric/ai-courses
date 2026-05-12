@@ -403,6 +403,10 @@ Output findings grouped by file, with severity levels.</code></pre>
       <p><strong>AI review augments humans, it doesn&rsquo;t replace them.</strong> Claude Code is excellent at catching bugs, style issues, and known vulnerability patterns. It&rsquo;s not great at judging whether the overall design is right, whether a feature matches the product intent, or whether the approach will create maintenance headaches six months from now. Keep humans in the loop for the high-judgment calls.</p>
     </div>
 
+    <div class="automation-box">
+      <p><strong>Keep review workflows bounded.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/pr-workflows.md" target="_blank">PR workflow boundary</a> is a useful reminder: automated PR review and status reporting should live behind explicit rules, clear output, and a human final decision. Treat those reports as structured evidence for the stack, not as an automatic merge oracle.</p>
+    </div>
+
     <h2>Exercise: Build Your Review Pipeline</h2>
 
     <div class="exercise-box">

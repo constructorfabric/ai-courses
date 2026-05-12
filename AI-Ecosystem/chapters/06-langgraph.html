@@ -265,6 +265,10 @@ app.invoke(None, config={"configurable": {"thread_id": "1"}})</code></pre>
 
     <p>Checkpoints are stored in a backend of your choice (memory for development, SQLite or Postgres for production). Think of it like git for your workflow's state.</p>
 
+    <div class="why-care-box">
+      <strong>Related pattern:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> is not a LangGraph replacement, but its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> solve a similar state problem for developer workflows. Instead of graph checkpoints, it keeps a manifest and phase files on disk so a long-running AI coding task can stop, resume, and prove which acceptance criteria are already complete.
+    </div>
+
     <h2>LangGraph vs LangChain: When to Use Which</h2>
 
     <table>

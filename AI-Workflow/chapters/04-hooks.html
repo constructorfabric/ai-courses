@@ -202,6 +202,10 @@ fi</code></pre>
       </ol>
     </div>
 
+    <div class="automation-box">
+      <strong>Pair hooks with deterministic validators.</strong> A hook is the trigger; the check it runs should be something repeatable. <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/traceability-validation.md" target="_blank">validation feature</a> is a good example of the pattern: it reports structure, reference, and traceability issues with paths and line numbers, while Claude Code still handles the reasoning and repair.
+    </div>
+
     <div class="before-after-box">
       <div class="before">
         <h4>Without the Lint Hook</h4>

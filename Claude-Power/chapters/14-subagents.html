@@ -357,6 +357,11 @@ Provide feedback organized by priority:
     <h3>Isolated Worktree Edits</h3>
     <p>Set <code>isolation: worktree</code> on a subagent that runs experiments &mdash; it gets a temporary git worktree, makes its edits there, and the worktree is auto-cleaned if it produces no changes. Your working tree stays clean even if the experiment fails midway.</p>
 
+    <div class="power-tip">
+      <h4>Power Tip: Generate the Boring Subagents</h4>
+      <p>For repeatable team workflows, hand-writing every specialist agent gets old fast. <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/subagent-registration.md" target="_blank">subagent-registration design</a> shows a production pattern: generate role-specific agents such as codegen and PR review with scoped tools, prompts, and host-specific file locations.</p>
+    </div>
+
     <div class="exercise-box">
       <h4>Build a code-review-fanout workflow</h4>
       <p>Create three project subagents and a slash command that runs them in parallel. By the end you'll have a single prompt that does what used to be three sequential review passes.</p>

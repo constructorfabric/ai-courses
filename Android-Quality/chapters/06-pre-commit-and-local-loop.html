@@ -203,6 +203,10 @@ files.</div>
     <p>The pre-push hook is the right home for: full lint, detekt across all modules (not just staged files), <code>./gradlew :app:assembleDebug</code> if you want a compile sanity check, and unit tests of modules whose files changed since last push.</p>
 
     <div class="tip-box">
+      <strong>Add repo-doc checks to the same ladder.</strong> If your team uses <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> artifacts, <code>cfc --json validate</code> can sit beside lint and detekt as a pre-push or CI-only check. The <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/skills/cypilot/SKILL.md" target="_blank">CLI contract</a> keeps validation machine-readable, so failures can be reported without turning your Android quality loop into another manual checklist.
+    </div>
+
+    <div class="tip-box">
       <strong>The 2-minute rule.</strong> If your pre-push hook takes longer than two minutes, demote the slowest task to CI. Anything beyond that and developers will <em>--no-verify</em> their way around it &mdash; and your local layer becomes useless. Pre-push is for "fast enough to wait through"; the heaviest stuff (instrumented tests, R8 release builds, dependency-vulnerability scans) belongs in CI.
     </div>
 

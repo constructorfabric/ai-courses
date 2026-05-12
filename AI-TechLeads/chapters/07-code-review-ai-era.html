@@ -248,6 +248,11 @@
       <p>AI code review tools are excellent at catching: syntax issues, security vulnerabilities, style violations, and obvious bugs. They're poor at catching: <strong>intent mismatches</strong> (code does X correctly but X was the wrong thing to do), <strong>performance implications at scale</strong>, and <strong>cross-service dependencies</strong>. Use both AI and human review &mdash; they catch different things.</p>
     </div>
 
+    <div class="leadership-box">
+      <h3>Bounded Review Automation</h3>
+      <p><a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/.bootstrap/config/kits/sdlc/workflows/pr-review.md" target="_blank">PR review</a> and <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/.bootstrap/config/kits/sdlc/workflows/pr-status.md" target="_blank">PR status</a> workflows are good examples of a bounded first pass: fetch fresh context, apply a configured checklist, report findings, and keep human merge judgment intact. That is the standard you want from AI review tooling, not a magic approve button.</p>
+    </div>
+
     <h2>PR Etiquette in the AI Era</h2>
 
     <p>Your team needs updated PR conventions. Here's what works:</p>
