@@ -250,6 +250,10 @@ The CI pipeline is failing. Fix it:
 # - If passing, commit: "checkpoint: completed [step name]"
 # - If failing, stop and report</code></pre>
 
+      <div class="tip-box">
+        <strong>Durable agent checkpoints:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> use a manifest plus phase files so long-running work has explicit status, dependencies, acceptance criteria, and failure reporting. That gives the agentic loop a file-backed memory of what is pending, in progress, done, or failed.
+      </div>
+
       <h3>Sub-Agents and Agent Teams</h3>
       <p>Claude Code can spawn sub-agents for parallel work. For example, a main agent orchestrates the feature implementation while sub-agents handle independent tasks:</p>
 

@@ -49,6 +49,10 @@
 
     <p>Most of the trust problems with AI-augmented specs trace back to one of those two missing signals. The spec reads beautifully and asserts a 30% adoption uplift; engineering can&rsquo;t tell whether you ran the numbers or the model rounded for you. The AC list covers seven edge cases; engineering can&rsquo;t tell whether you saw those cases in support tickets or the assistant brainstormed them. Adding provenance and confidence isn&rsquo;t bureaucracy &mdash; it&rsquo;s the simplest way to stop forcing engineering to play detective.</p>
 
+    <div class="tip-box">
+      <p><strong>For heavier handoffs:</strong> Some engineering teams use stable IDs and links so a requirement, design choice, and implementation change can point back to one another. <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/specs/traceability.md" target="_blank">traceability format</a> is an engineering-facing version of the same idea: give people durable anchors, not just polished prose.</p>
+    </div>
+
     <p>One way to think about it: in 2020, an engineer reading a spec assumed every claim came from <em>somewhere</em> &mdash; a customer interview, a ticket, a meeting, your own analysis. The default trust was &ldquo;the PM saw something to write this.&rdquo; In 2026, that default has shifted. An engineer reading a spec now assumes any claim <em>could</em> have come from a model, unless the spec says otherwise. The conventions in this chapter aren&rsquo;t there to apologize for using AI &mdash; they&rsquo;re there to put the default trust back where it used to be, by making the source of each load-bearing claim visible. You&rsquo;re not adding new ceremony; you&rsquo;re restoring an old contract under new conditions.</p>
 
     <h2>Marking confirmed vs. assumed, inline</h2>

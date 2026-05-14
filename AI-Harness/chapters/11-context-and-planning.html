@@ -63,6 +63,11 @@
         <p><strong>In a session:</strong> Press <code>Shift+Tab</code> to toggle between plan and act modes. You can plan first, review the plan, then switch to act mode for implementation.</p>
         <p><strong>From the command line:</strong> Start with <code>claude --mode plan</code> to begin in plan mode. Or <code>claude --mode auto</code> to let the model decide when to plan.</p>
       </div>
+
+      <div class="tip-box">
+        <h3>Durable Plan State</h3>
+        <p><a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> turn planning into a filesystem contract: a <code>plan.toml</code> manifest plus phase files with dependencies, status, and acceptance criteria. That matters when a task crosses context resets, handoffs, or more than one agent session.</p>
+      </div>
     </section>
 
     <!-- S3: When Plan Mode Earns Its Keep -->

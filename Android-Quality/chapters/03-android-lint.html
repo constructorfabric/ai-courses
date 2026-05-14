@@ -308,6 +308,10 @@ jobs:
       <div class="recipe-note">Once this job is green on <code>main</code>, enable branch protection: Settings &rarr; Branches &rarr; Branch protection rule &rarr; Require status checks &rarr; tick "Android Lint." Now the gate is real.</div>
     </div>
 
+    <div class="tip-box">
+      <p><strong>Same pattern, different surface.</strong> Android Lint is a deterministic gate over Android code; <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/traceability-validation.md" target="_blank">validator</a> applies the same gate idea to artifact structure, cross-references, and traceability markers. Teams using both get code-safety checks and delivery-evidence checks in the same CI mindset.</p>
+    </div>
+
     <h2>IDE integration &mdash; close the loop</h2>
 
     <p>Android Studio runs Lint inspections in real time as you type. The catch: by default it does not respect your project's <code>lint.xml</code> severities. Until you tell it to, the IDE shows <code>HardcodedText</code> as a warning while CI rejects it as an error &mdash; a confusing developer experience.</p>

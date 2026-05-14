@@ -176,6 +176,10 @@ See @README.md for project overview and @package.json for available scripts.
 
       <p>This gives every coding tool the same baseline rules while letting you encode Claude-specific behavior (plan mode, hooks, skills) without polluting the shared file.</p>
 
+      <div class="team-tip">
+        <strong>Repo-attached control plane:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> uses the same idea at a broader workflow layer: a repo-local <code>.cf-constructor/</code> setup directory plus generated host integration files for tools such as Claude, Cursor, Windsurf, Copilot, and OpenAI. Its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/README.md" target="_blank">repository-oriented model</a> is a useful reference when your team wants shared AI instructions, validation settings, and workflow entry points to live in version control instead of in someone's chat history.
+      </div>
+
       <h3>Excluding Noisy Ancestors in Monorepos</h3>
 
       <p>In a large monorepo, ancestor CLAUDE.md files from other teams can leak into your context window and contradict your local rules. The <code>claudeMdExcludes</code> setting takes glob patterns and skips matching files entirely. Configure it locally so the exclusion stays on your machine:</p>

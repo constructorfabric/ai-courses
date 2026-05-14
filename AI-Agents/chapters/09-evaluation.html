@@ -237,6 +237,10 @@ suite.run(run_agent)  # run_agent from Chapter 4</code></pre>
       <p>You&rsquo;re not checking for an exact match &mdash; the agent might take a different but equally valid path. Instead, check: Did the agent use all the <strong>key tools</strong>? Did it avoid <strong>unnecessary</strong> calls? Did it call tools in a <strong>sensible order</strong>?</p>
     </div>
 
+    <div class="tip-box">
+      <strong>Separate structural checks from judgment calls.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/traceability-validation.md" target="_blank">traceability and validation checks</a> are deterministic: they can report missing IDs, broken references, unchecked steps, and line-numbered issues without asking an LLM to judge quality. Use that style of check for the parts of an agent workflow that should be repeatable, then reserve LLM-as-judge for semantic quality.
+    </div>
+
 <pre><code>def evaluate_trajectory(actual_tools: list, golden: dict) -> dict:
     """Compare agent's tool calls against a golden trajectory."""
     scores = {}

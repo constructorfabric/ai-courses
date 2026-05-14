@@ -336,6 +336,10 @@ When migrating an XML layout file:
       </div>
 
       <p>Engineer types: <em>"Migrate the screen for LIN-4421 to Compose."</em> Claude pulls the ticket from the MCP server, runs the Skill, the subagent reviews, the hook lints, and the PR opens. Half an hour of XML migration, three lines of human input.</p>
+
+      <div class="tip-box">
+        <strong>Workflow-boundary example:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> can generate host-specific entry points for tools such as Claude, Cursor, Copilot, Windsurf, and OpenAI while keeping the underlying workflow definitions shared. Its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/agent-integration.md" target="_blank">agent integration feature</a> is a useful contrast to hand-built project stacks: the host files are adapters, while the workflow rules stay in one repo-attached system.
+      </div>
     </section>
 
     <!-- Anti-Patterns -->

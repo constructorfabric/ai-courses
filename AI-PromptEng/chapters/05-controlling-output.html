@@ -174,6 +174,11 @@ Return ONLY the JSON array. No explanation, no markdown fences.</pre>
       </div>
 
       <div class="tip-box">
+        <h4>Real-World Pattern: Agent-Readable CLI Output</h4>
+        <p><a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a> treats structured output as a control surface: most <code>cfc</code> commands can return JSON so agents and CI jobs can parse results instead of scraping prose. Its <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/specs/CLISPEC.md" target="_blank">CLI command specification</a> is the same idea as your prompt schema: define the fields, exit codes, and examples before another tool consumes the output.</p>
+      </div>
+
+      <div class="tip-box">
         <h4>Tip: Stripping Markdown Fences</h4>
         <p>AI models love wrapping JSON in <code>```json ... ```</code> markdown fences. If you're parsing the output programmatically, add: <strong>"Return ONLY the raw JSON. No markdown code fences, no explanation."</strong> If the model still wraps it, try: <strong>"Do NOT wrap the output in backticks or code blocks."</strong></p>
       </div>

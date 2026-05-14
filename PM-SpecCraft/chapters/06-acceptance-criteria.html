@@ -266,6 +266,10 @@ DEFINITION OF DONE &mdash; team standing bar (rev 2026-Q1)
 
     <p>The PM&rsquo;s role with the DoD isn&rsquo;t to negotiate it per ticket &mdash; that path leads to ten different DoDs across ten specs and a team that quietly stops trusting any of them. The PM&rsquo;s role is to agree the DoD with engineering and design once a quarter, write it down somewhere everyone can find it, and reference it from every PRD with a single line: &ldquo;Standard team DoD applies; see [link].&rdquo;</p>
 
+    <div class="tip-box">
+      <strong>Engineering-side proof:</strong> Some teams pair a DoD with deterministic checks, so the standing bar is not only remembered but actually run. <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/traceability-validation.md" target="_blank">validation model</a> is one example: it can check configured artifact structure, links, IDs, and traceability, while the PM still owns whether the AC describe the right product outcome.
+    </div>
+
     <p>If a particular feature has a DoD requirement above the standard bar &mdash; say, a partner integration needs a security review that other features don&rsquo;t &mdash; that goes in the PRD as a one-off addition: &ldquo;In addition to standard DoD: security review by partner-eng before launch.&rdquo; The standing bar stays standing. The exceptions are visible.</p>
 
     <p>Two failure modes to recognize. One: the DoD has thirty bullets and the team has stopped reading it. The cure is to cut to the seven that actually block ship. Two: the DoD has two bullets and the team is rebuilding it from scratch in every PRD. The cure is to take a quiet hour with engineering and write the missing five together.</p>

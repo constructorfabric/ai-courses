@@ -204,6 +204,10 @@ why you're calling it and what you expect to learn."""
       <p><strong>Trade-off:</strong> Uses extra tokens for the plan, but dramatically reduces wasted cycles from the agent repeating work or forgetting its progress.</p>
     </div>
 
+    <div class="tip-box">
+      <strong>File-backed plans are the grown-up version of this pattern.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/execution-plans.md" target="_blank">execution plans</a> store phase files and a manifest outside the conversation, so long tasks can survive context resets, handoffs, and partial completion. The model still reasons, but the plan state is inspectable project data instead of fragile chat memory.
+    </div>
+
     <h2>Architecture 4: Reflexion (Self-Correction)</h2>
 
     <p>What if the agent could review its own work and fix mistakes? That&rsquo;s Reflexion &mdash; an architecture where the agent adds a <strong>critique step</strong> after producing output:</p>

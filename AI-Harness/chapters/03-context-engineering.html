@@ -196,6 +196,10 @@
       Recent research from ETH Zurich suggests a nuance: <strong>only include information the model can't figure out on its own.</strong> Things like "this project uses TypeScript" are redundant &mdash; the model can see that from the files. Focus on things the model <em>can't</em> infer: custom build commands, non-obvious conventions, specific tooling decisions, and architectural rules that aren't visible in the code.
     </div>
 
+    <div class="tip-box">
+      <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/features/agent-integration.md" target="_blank">agent integration</a> layer shows this progressive-disclosure pattern across tools: generate the native entry points each harness knows how to read, while keeping workflow instructions in shared repo files. The context file stays small; the detailed workflow loads when the user actually asks for that capability.
+    </div>
+
     <!-- System Reminders -->
     <h2>System Reminders: Fighting Instruction Fade</h2>
 

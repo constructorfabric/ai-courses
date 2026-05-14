@@ -296,6 +296,10 @@ escalate_tool = {
       <strong>Combine patterns.</strong> Budget + approval gates is the most common production setup. The budget prevents runaway costs while approval gates prevent dangerous actions. They work on different dimensions (resources vs risk) so they complement each other naturally.
     </div>
 
+    <div class="tip-box">
+      <strong>Approval gates should be part of the workflow contract.</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>&rsquo;s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/skills/cypilot/SKILL.md" target="_blank">agent-safe invocation rules</a> require explicit confirmation before write-capable commands, while read-only analysis can proceed directly. That split is a useful model: make the safe path fast, and make the risky path pause with clear consequences.
+    </div>
+
     <h2>Pattern 4: Audit Trails</h2>
 
     <p>Not all oversight happens in real time. <strong>Audit trails</strong> let you review what the agent did after the fact &mdash; essential for debugging, compliance, and building trust.</p>

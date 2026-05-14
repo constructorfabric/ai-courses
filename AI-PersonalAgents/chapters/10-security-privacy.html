@@ -306,6 +306,11 @@ Security rules — CRITICAL:
       Prompt injection defenses are not foolproof. The LLM fundamentally treats all text as potential instructions. The rules above make attacks harder but not impossible. This is why the <strong>approval-required permission model</strong> is your real safety net &mdash; even if the agent gets confused by injected text, it still can't take dangerous actions without your explicit confirmation.
     </div>
 
+    <div class="privacy-box">
+      <h3>Developer Workflow Analogy</h3>
+      <p>In developer tools, <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/skills/cypilot/SKILL.md" target="_blank">agent-safe invocation rules</a> use explicit confirmation gates before write-capable actions. Your personal agent needs the same shape: read-only by default, approval before changing the world, and logs that show what happened.</p>
+    </div>
+
     <h2>Audit Logging: Trust but Verify</h2>
 
     <p>Every action your agent takes should be logged. Every email it reads, every device it controls, every expense it logs. You may never look at these logs &mdash; but when something goes wrong, they're invaluable.</p>

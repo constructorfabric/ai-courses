@@ -345,6 +345,10 @@ fileorg ~/Downloads --dry-run | tt "create a shell script from these moves"</cod
       <p>Read from stdin, write to stdout, use stderr for status messages. If your tool follows this convention, it plays nicely with every other tool in the terminal &mdash; including your other AI tools.</p>
     </div>
 
+    <div class="tip-box">
+      <strong>Reference design:</strong> <a href="https://github.com/cyberfabric/cyber-constructor" target="_blank">Cyber Constructor</a>'s <a href="https://github.com/cyberfabric/cyber-constructor/blob/main/architecture/specs/CLISPEC.md" target="_blank">CLISPEC</a> is a compact example of documenting CLI commands for both humans and agents. It spells out commands, arguments, options, exit codes, and examples so an AI tool can use the interface without guessing.
+    </div>
+
     <h2>Performance Tips</h2>
 
     <p>AI CLI tools have one big weakness: latency. An API call takes 1-3 seconds. Here's how to keep things snappy:</p>
